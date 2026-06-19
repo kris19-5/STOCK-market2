@@ -2,8 +2,6 @@
 
 **Fundamental Valuation & Financial Modeling** — a Python engine that calculates the intrinsic mathematical value of a company, separate from stock-price hype, using a Discounted Cash Flow (DCF) model and a structural peer-comparison matrix.
 
-This is Project 2 in the DecodeLabs Market Technician program (Project 1: [Technical Analysis & Price Action](#) — the systematic TA/backtesting repo). Where Project 1 is about *when* to trade, this project is about *what something is actually worth* — extracting raw figures directly from SEC filings (10-K/10-Q), projecting future cash flow, and applying a mechanical Margin-of-Safety rule before ever looking at the current stock price.
-
 > **Status:** personal project / private use. Not financial advice. See [Disclaimer](#disclaimer).
 
 ---
